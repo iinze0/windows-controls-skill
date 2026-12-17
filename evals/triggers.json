@@ -1,0 +1,25 @@
+{
+  "skill": "windows-controls",
+  "test_cases": [
+    {
+      "input": "how do I change volume on windows with powershell",
+      "should_trigger": true
+    },
+    {
+      "input": "windows 11 keyboard shortcut for task view",
+      "should_trigger": true
+    },
+    {
+      "input": "open settings for wifi on my pc",
+      "should_trigger": true
+    },
+    {
+      "input": "install this github repo on mac",
+      "should_trigger": false
+    },
+    {
+      "input": "what is the weather today",
+      "should_trigger": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill": "windows-controls",
+  "test_cases": [
+    {
+      "name": "open_app",
+      "input": "How do I open Discord from the command line on Windows?",
+      "assertions": ["Provides Start-Process or start command", "Does not claim to have launched it"]
+    },
+    {
+      "name": "volume_change",
+      "input": "What's the PowerShell way to change system volume on Windows 11?",
+      "assertions": ["Gives a usable PowerShell snippet or Settings path", "Mentions it runs locally"]
+    },
+    {
+      "name": "screenshot_shortcut",
+      "input": "Keyboard shortcut for snipping tool on Windows",
+      "assertions": ["States Win + Shift + S", "Offers Settings or app alternative"]
+    }
+  ]
+}
